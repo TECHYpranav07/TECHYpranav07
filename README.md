@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack
 
 **Languages:**
-Python • C++ • C
+Python 
 
 **AI/ML:**
 Scikit-learn • TensorFlow • Pandas • NumPy
