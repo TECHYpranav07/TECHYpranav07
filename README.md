@@ -37,7 +37,7 @@
 
 - Contribute meaningfully to open-source **AI/ML & Computer Vision** ecosystems
 - Build reliable, reproducible agentic AI and ML systems
-- Participate in **Google Summer of Code (GSoC) 2027**
+
 
 ---
 
